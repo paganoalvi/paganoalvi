@@ -12,7 +12,7 @@
 
 ## 👨‍💻 Sobre mí
 
-Soy estudiante de **Analista Programador Universitario** en la **Universidad Nacional de La Plata**, en mi anteúltimo año. Me apasiona la tecnología, el software libre, la ciencia de datos y los sistemas distribuidos.
+Soy estudiante de **Analista Programador Universitario** en la **Universidad Nacional de La Plata**, en mi ultimo año. Me apasiona la tecnología, el software libre, la ciencia de datos y los sistemas distribuidos.
 
 Además, soy piloto privado profesional y exjugador de rugby. Disfruto del trabajo en equipo, me considero empático, responsable y comprometido. Hablo inglés de forma fluida gracias a una experiencia laboral en EE.UU. como instructor de snowboard, donde afianzé mi capacidad de comunicación.
 
