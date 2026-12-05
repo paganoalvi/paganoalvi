@@ -2,6 +2,10 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E2440,100:2E7BF6&height=200&section=header&text=Álvaro%20Ángel%20Pagano&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Analista%20Programador%20·%20Full%20Stack%20%26%20IoT&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Álvaro Ángel Pagano — Analista Programador · Full Stack & IoT"/>
 
 <p align="center">
+  <b>🇦🇷 Español</b> · <a href="README.en.md">🇺🇸 English</a>
+</p>
+
+<p align="center">
   <a href="https://access-server-01.tailb2cc78.ts.net:10000">
     <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=1200&color=2E7BF6&center=true&vCenter=true&width=640&height=50&lines=Especialista+en+elicitaci%C3%B3n+de+requerimientos;Necesidad+de+negocio+%E2%86%92+soluci%C3%B3n+t%C3%A9cnica;Arquitectura+%C2%B7+Frontend+%C2%B7+Backend+%C2%B7+Servidores;Agentes+de+IA+en+Accenture;Abierto+a+nuevas+propuestas+%F0%9F%9A%80" alt="Especialista en elicitación de requerimientos · Necesidad de negocio → solución técnica · Arquitectura, frontend, backend y servidores · Agentes de IA en Accenture · Abierto a nuevas propuestas"/>
   </a>
