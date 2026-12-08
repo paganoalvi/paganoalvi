@@ -34,7 +34,7 @@ Soy **especialista en elicitación de requerimientos** y en entender las necesid
 - 💼 Hoy: **Packaged Application Development Analyst en Accenture** — Workday, Workday Prism y **agentes de IA**.
 - 🎓 Último año de **Analista Programador Universitario** en la **UNLP**.
 - 🔧 Técnico electromecánico: me gusta entender el sistema completo, del sensor a la interfaz.
-- 🖥️ Mi [sitio web](https://access-server-01.tailb2cc78.ts.net:10000) corre en **mi propio Ubuntu Server casero**, publicado con Tailscale Funnel.
+- 🖥️ Mi [sitio web corre en **mi propio Ubuntu Server casero**, publicado con Tailscale Funnel.
 
 ### 🎯 Lo que aporto
 
